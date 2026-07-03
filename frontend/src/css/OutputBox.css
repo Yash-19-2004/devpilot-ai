@@ -1,0 +1,150 @@
+.output-box{
+    margin-top:30px;
+    background:#1e293b;
+    border-radius:12px;
+    padding:25px;
+}
+
+.output-header{
+    margin-bottom:20px;
+}
+
+.output-header h2{
+    color:white;
+    font-size:24px;
+}
+
+.output-content{
+    min-height:250px;
+    background:#0f172a;
+    border:1px solid #334155;
+    border-radius:10px;
+    padding:20px;
+    overflow-x:auto;
+}
+
+/* AI Response */
+
+.output-content p{
+    color:white;
+    font-size:16px;
+    line-height:1.7;
+    margin-bottom:12px;
+}
+
+.output-content span{
+    color:#94a3b8;
+    line-height:1.7;
+}
+
+.output-content h1,
+.output-content h2,
+.output-content h3,
+.output-content h4{
+    color:white;
+    margin:18px 0 10px;
+}
+
+.output-content ul,
+.output-content ol{
+    margin-left:20px;
+    color:white;
+}
+
+.output-content li{
+    margin:8px 0;
+}
+
+.output-content pre{
+    background:#020617;
+    padding:15px;
+    border-radius:8px;
+    overflow-x:auto;
+    margin:15px 0;
+}
+
+.output-content code{
+    color:#38bdf8;
+    font-family:Consolas, monospace;
+    font-size:14px;
+}
+
+.output-content table{
+    width:100%;
+    border-collapse:collapse;
+    margin:20px 0;
+}
+
+.output-content th,
+.output-content td{
+    border:1px solid #334155;
+    padding:10px;
+    color:white;
+    text-align:left;
+}
+
+.output-content th{
+    background:#1e293b;
+}
+
+/* ===========================
+        Tablet
+=========================== */
+
+@media (max-width:768px){
+
+    .output-box{
+        padding:20px;
+    }
+
+    .output-header h2{
+        font-size:22px;
+    }
+
+    .output-content{
+        padding:18px;
+    }
+
+}
+
+/* ===========================
+        Mobile
+=========================== */
+
+@media (max-width:480px){
+
+    .output-box{
+        padding:15px;
+        margin-top:20px;
+    }
+
+    .output-header h2{
+        font-size:20px;
+        text-align:center;
+    }
+
+    .output-content{
+        min-height:180px;
+        padding:15px;
+    }
+
+    .output-content p,
+    .output-content span{
+        font-size:14px;
+    }
+
+    .output-content pre{
+        padding:12px;
+    }
+
+    .output-content code{
+        font-size:13px;
+    }
+
+    .output-content table{
+        display:block;
+        overflow-x:auto;
+        white-space:nowrap;
+    }
+
+}

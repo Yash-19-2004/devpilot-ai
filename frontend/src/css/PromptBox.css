@@ -1,0 +1,131 @@
+.prompt-box{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+}
+
+.prompt-box h2{
+    color:white;
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.prompt-box textarea{
+    width:100%;
+    height:180px;
+    background:#0f172a;
+    color:white;
+    border:1px solid #334155;
+    border-radius:10px;
+    padding:15px;
+    resize:vertical;
+    outline:none;
+    font-size:15px;
+    line-height:1.6;
+}
+
+.prompt-box textarea::placeholder{
+    color:#94a3b8;
+}
+
+.prompt-box button{
+    margin-top:20px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 28px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.prompt-box button:hover{
+    background:#1d4ed8;
+}
+
+.prompt-box button:disabled{
+    opacity:.7;
+    cursor:not-allowed;
+}
+
+.examples{
+    margin-top:25px;
+}
+
+.examples h3{
+    color:white;
+    margin-bottom:15px;
+}
+
+.examples ul{
+    list-style:none;
+}
+
+.examples li{
+    color:#94a3b8;
+    margin:10px 0;
+}
+
+/* ===========================
+        Tablet
+=========================== */
+
+@media (max-width:768px){
+
+    .prompt-box{
+        padding:20px;
+    }
+
+    .prompt-box h2{
+        font-size:22px;
+    }
+
+    .prompt-box textarea{
+        height:160px;
+        font-size:15px;
+    }
+
+    .prompt-box button{
+        width:100%;
+        padding:14px;
+    }
+
+}
+
+/* ===========================
+        Mobile
+=========================== */
+
+@media (max-width:480px){
+
+    .prompt-box{
+        padding:15px;
+    }
+
+    .prompt-box h2{
+        font-size:20px;
+        text-align:center;
+    }
+
+    .prompt-box textarea{
+        height:140px;
+        padding:12px;
+        font-size:14px;
+    }
+
+    .prompt-box button{
+        width:100%;
+        padding:14px;
+        font-size:15px;
+    }
+
+    .examples h3{
+        font-size:18px;
+    }
+
+    .examples li{
+        font-size:14px;
+    }
+
+}
